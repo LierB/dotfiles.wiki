@@ -66,12 +66,6 @@ yay -S cava tty-clock snake 2048.c
 
 ### Fonts & Icons & cursors
 You can use the defaults or any font, icon set and cursor you find pretty. I explain the setup of my selection with the next update of the wiki.
-```shell
-JetBrains Mono font
-ketsa-icon-theme
-reversal-icon-theme
-rose-pine cursor
-```
 
 ## Clone repository
 Now we are ready to clone the git repository. Navigate to the desired location where you would like to store the cloned directory. 
